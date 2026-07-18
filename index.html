@@ -1,0 +1,447 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIVASAMINATHAN T - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function() {
+    emailjs.init("J9CKBCD1ZE_w0cJqM"); // Replace with your actual public key
+  })();
+</script>
+
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Sivasaminathan T</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#internship" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#certifications" class="nav-link">Certifications</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span>
+                    <span class="badge-text">Available for Opportunities</span>
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Sivasaminathan T</span>
+                </h1>
+                <p class="hero-subtitle">IT Student | Data Analytics Enthusiast</p>
+                <p class="hero-description">
+                    Driven IT student committed to learning, building, and innovating with technology.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="sivasaminathan_resume.pdf" target="_blank" class="btn btn-secondary">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card-wrapper">
+                    <div class="profile-card">
+                        <div class="profile-image">
+                            <img src="siva2.jpeg" alt="Profile Picture">
+                        </div>
+                    </div>
+                    <!-- Floating Stat 1 -->
+                    <div class="floating-badge badge-1">
+                        <div class="badge-icon"><i class="fas fa-code"></i></div>
+                        <div class="badge-info">
+                            <span class="badge-title">1,500+</span>
+                            <span class="badge-sub">Solved Problems</span>
+                        </div>
+                    </div>
+                    <!-- Floating Stat 2 -->
+                    <div class="floating-badge badge-2">
+                        <div class="badge-icon"><i class="fas fa-chart-bar"></i></div>
+                        <div class="badge-info">
+                            <span class="badge-title">Data Analytics</span>
+                            <span class="badge-sub">Enthusiast</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages & Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="python">
+                            <i class="devicon-python-plain colored"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item" data-skill="sql">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <div class="skill-item" data-skill="html5">
+                            <i class="fab fa-html5" style="color: #e34c26;"></i>
+                            <span>HTML5</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Mobile & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="git">
+                            <i class="devicon-git-plain colored"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item" data-skill="github">
+                            <i class="fab fa-github" style="color: #8b949e;"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-item" data-skill="powerbi">
+                            <i class="fas fa-chart-column" style="color: #f2c811;"></i>
+                            <span>Power BI</span>
+                        </div>
+                        <div class="skill-item" data-skill="excel">
+                            <i class="fas fa-file-excel" style="color: #107c41;"></i>
+                            <span>Excel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Internship Section -->
+    <section id="internship" class="education">
+        <div class="container">
+            <h2 class="section-title">Internship Experience</h2>
+            <div class="education-content">
+                <div class="education-item">
+                    <div class="education-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>BIGSIBUCKS Innovation Private Limited</h3>
+                        <h4>Data JAVA & PYTHON Intern</h4>
+                        <span class="education-date">19 Days</span>
+                        <p style="margin-top: 10px;">Gained practical experience in Data Analytics, Python, and Java through real-world projects and technical assignments. Performed data analysis, data processing, and application development while improving programming and debugging skills. Collaborated with team members to deliver efficient solutions and strengthened analytical and problem-solving abilities.</p>
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects" tabindex="0">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- 1. NextRole AI -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="career.png" alt="NextRole AI">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/sivasaminathan26/NextRole-AI.git" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/sivasaminathan26/NextRole-AI.git" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>NextRole AI</h3>
+                        <p>Developed an AI-powered Career Guidance and Resume Analysis platform that helps users identify suitable career paths based on their interests and skills. The system analyzes resumes to detect skill gaps, provides personalized learning recommendations, and suggests role-specific career opportunities, enabling students to make informed career decisions and enhance their employability.</p>    
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Numpy</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">GitHub</span>
+                        </div>
+                        <div class="project-footer-links">
+                            <a href="https://github.com/sivasaminathan26/NextRole-AI.git" target="_blank" class="project-text-link">View Repository <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. RETAIL SALES ANALYTICS DASHBOARD -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="retail.jpeg" alt="RETAIL SALES ANALYTICS DASHBOARD">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/sivasaminathan26/RETAIL-SALES-ANALYTICS-DASHBOARD.git" target="_blank" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                                <a href="https://github.com/sivasaminathan26/RETAIL-SALES-ANALYTICS-DASHBOARD.git" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>RETAIL SALES ANALYTICS DASHBOARD</h3>
+                        <p>Developed an interactive Retail Sales Analytics Dashboard in Microsoft Excel to analyze sales performance using Pivot Tables, Pivot Charts, Slicers, and KPI cards. Performed sales analysis across regions, product categories, and monthly trends to identify business insights, while creating dynamic visualizations for Sales, Profit, Orders, and Quantity to support data-driven decision-making.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">EXCEL</span>
+                            <span class="tech-tag">PIVOT TABLE</span>
+                            <span class="tech-tag">SLICERS</span>
+                            <span class="tech-tag">KPI CARDS</span>
+                            <span class="tech-tag">DASHBOARD DESIGN</span>
+                        </div>
+                        <div class="project-footer-links">
+                            <a href="https://github.com/sivasaminathan26/RETAIL-SALES-ANALYTICS-DASHBOARD.git" target="_blank" class="project-text-link">View Repository <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+              
+                <a href="#" target="_blank" class="cert-card-link">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Data Base Management System</h3>
+                    <p>NPTEL</p>
+                    <span class="cert-date">2026</span>
+                </div>
+                </a>
+                <a href="#" target="_blank" class="cert-card-link">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Introduction to Modern AI </h3>
+                    <p>Cisco</p>
+                    <span class="cert-date">2026</span>
+                </div>
+                </a>
+                <a href="#" target="_blank" class="cert-card-link">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="devicon-oracle-original colored"></i>
+                    </div>
+                    <h3>Cloud Infrastructure Certified </h3>
+                    <p>Oracle</p>
+                    <span class="cert-date">2025</span>
+                </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Activities</h2>
+            <div class="achievements-list">
+                
+
+                <div class="achievement-item">
+                    <i class="fas fa-code achievement-icon"></i>
+                    <div>
+                        <h3>Competitive Coding Platforms</h3>
+                        <p>Solved <strong>1,500+ Skillrack</strong> problems, reflecting persistent coding practice and strong analytical skills.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <i class="fas fa-lightbulb achievement-icon"></i>
+                    <div>
+                        <h3>Data Sprint 2.0</h3>
+                        <p>Collaborated in a 24-hour Data Science Hackathon to design and implement data-driven solutions.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <i class="fas fa-users achievement-icon"></i>
+                    <div>
+                        <h3>IEEE Secretary</h3>
+                        <p>Organized an IEEE technical event and conducted an interactive Kahoot quiz to enhance participant engagement.</p>
+                    </div>
+                </div>
+                <div class="achievement-item">
+                    <i class="fas fa-medal achievement-icon"></i>
+                    <div>
+                        <h3>Symposium</h3>
+                        <p>Won Second Prize in the Pictocode Contest at SIMATS Engineering's International Technical Fest, Neuroverse 2025.</p>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-content">
+                <div class="education-item">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>Bachelor of Technology - Information Technology</h3>
+                        <h4>St. Joseph's Institute of Technology</h4>
+                        <span class="education-date">2024 - 2028</span>
+                        <p>
+                            Specialized in Data Analytics, statistical analysis, data visualization, and data-driven decision-making. Maintained a strong academic record while actively participating in analytics projects, technical events, and problem-solving activities.
+
+                        </p>
+                        <div class="education-highlights">
+                            <span class="highlight-item">CGPA: 7.95 / 10</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="education-details">
+                        <h3>Higher Secondary Education</h3>
+                        <h4>Fathima Mat Hr Sec School</h4>
+                        <span class="education-date">2023 - 2024</span>
+                        <p>
+                            Major in Mathematics with Computer Science</p>
+                        <div class="education-highlights">
+                            <span class="highlight-item">83.33%</span>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <p>
+                        I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology. 
+                        Feel free to reach out through any of the channels below.
+                    </p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>sivasaminathan.tarasu@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>College</h4>
+                                <p>St. Joseph's Institute of Technology</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Chennai, Tamil Nadu</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/sivasaminathan26" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sivasaminathan-t-dataanalyst/" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:sivasaminathan.tarasu@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="year"></span> Sivasaminathan T. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
